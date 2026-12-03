@@ -1,0 +1,379 @@
+{
+  "style": "Durdraw pixel art, terracotta and coral",
+  "icons": [
+    {
+      "id": "blender",
+      "label": "Blender",
+      "category": "herramienta",
+      "file": "blender.svg",
+      "source": "source/sheet-01.txt",
+      "sheetPosition": {
+        "row": 1,
+        "column": 1
+      }
+    },
+    {
+      "id": "vscodium",
+      "label": "VSCodium",
+      "category": "herramienta",
+      "file": "vscodium.svg",
+      "source": "source/sheet-01.txt",
+      "sheetPosition": {
+        "row": 1,
+        "column": 2
+      }
+    },
+    {
+      "id": "opencode-ai-cli",
+      "label": "OpenCode AI CLI",
+      "category": "agente-ia",
+      "file": "opencode-ai-cli.svg",
+      "source": "source/sheet-01.txt",
+      "sheetPosition": {
+        "row": 1,
+        "column": 3
+      }
+    },
+    {
+      "id": "copilot-cli",
+      "label": "Copilot CLI",
+      "category": "agente-ia",
+      "file": "copilot-cli.svg",
+      "source": "source/sheet-01.txt",
+      "sheetPosition": {
+        "row": 1,
+        "column": 4
+      }
+    },
+    {
+      "id": "antigravity-cli",
+      "label": "Antigravity CLI",
+      "category": "agente-ia",
+      "file": "antigravity-cli.svg",
+      "source": "source/sheet-01.txt",
+      "sheetPosition": {
+        "row": 1,
+        "column": 5
+      }
+    },
+    {
+      "id": "junie",
+      "label": "Junie",
+      "category": "agente-ia",
+      "file": "junie.svg",
+      "source": "source/sheet-01.txt",
+      "sheetPosition": {
+        "row": 1,
+        "column": 6
+      }
+    },
+    {
+      "id": "local-models",
+      "label": "Modelos locales",
+      "category": "ia-local",
+      "file": "local-models.svg",
+      "source": "source/sheet-01.txt",
+      "sheetPosition": {
+        "row": 1,
+        "column": 7
+      }
+    },
+    {
+      "id": "android-studio",
+      "label": "Android Studio",
+      "category": "herramienta",
+      "file": "android-studio.svg",
+      "source": "source/sheet-01.txt",
+      "sheetPosition": {
+        "row": 1,
+        "column": 8
+      }
+    },
+    {
+      "id": "linux",
+      "label": "Linux",
+      "category": "sistema",
+      "file": "linux.svg",
+      "source": "source/sheet-01.txt",
+      "sheetPosition": {
+        "row": 1,
+        "column": 9
+      }
+    },
+    {
+      "id": "linux-distros",
+      "label": "Distribuciones Linux",
+      "category": "sistema",
+      "file": "linux-distros.svg",
+      "source": "source/sheet-01.txt",
+      "sheetPosition": {
+        "row": 1,
+        "column": 10
+      }
+    },
+    {
+      "id": "terminal",
+      "label": "Terminal",
+      "category": "entorno",
+      "file": "terminal.svg",
+      "source": "source/sheet-01.txt",
+      "sheetPosition": {
+        "row": 2,
+        "column": 1
+      }
+    },
+    {
+      "id": "docker-compose",
+      "label": "Docker Compose",
+      "category": "herramienta",
+      "file": "docker-compose.svg",
+      "source": "source/sheet-01.txt",
+      "sheetPosition": {
+        "row": 2,
+        "column": 2
+      }
+    },
+    {
+      "id": "godot",
+      "label": "Godot",
+      "category": "herramienta",
+      "file": "godot.svg",
+      "source": "source/sheet-01.txt",
+      "sheetPosition": {
+        "row": 2,
+        "column": 3
+      }
+    },
+    {
+      "id": "durdraw",
+      "label": "Durdraw",
+      "category": "herramienta",
+      "file": "durdraw.svg",
+      "source": "source/sheet-01.txt",
+      "sheetPosition": {
+        "row": 2,
+        "column": 4
+      }
+    },
+    {
+      "id": "mcp",
+      "label": "MCP",
+      "category": "protocolo",
+      "file": "mcp.svg",
+      "source": "source/sheet-01.txt",
+      "sheetPosition": {
+        "row": 2,
+        "column": 5
+      }
+    },
+    {
+      "id": "react",
+      "label": "React",
+      "category": "framework",
+      "file": "react.svg",
+      "source": "source/sheet-01.txt",
+      "sheetPosition": {
+        "row": 2,
+        "column": 6
+      }
+    },
+    {
+      "id": "vite",
+      "label": "Vite",
+      "category": "herramienta-web",
+      "file": "vite.svg",
+      "source": "source/sheet-01.txt",
+      "sheetPosition": {
+        "row": 2,
+        "column": 7
+      }
+    },
+    {
+      "id": "css",
+      "label": "CSS nativo",
+      "category": "estilos-web",
+      "file": "css.svg",
+      "source": "source/sheet-01.txt",
+      "sheetPosition": {
+        "row": 2,
+        "column": 8
+      }
+    },
+    {
+      "id": "pnpm",
+      "label": "pnpm",
+      "category": "herramienta-web",
+      "file": "pnpm.svg",
+      "source": "source/sheet-01.txt",
+      "sheetPosition": {
+        "row": 2,
+        "column": 9
+      }
+    },
+    {
+      "id": "flutter-dart",
+      "label": "Flutter y Dart",
+      "category": "framework",
+      "file": "flutter-dart.svg",
+      "source": "source/sheet-01.txt",
+      "sheetPosition": {
+        "row": 2,
+        "column": 10
+      }
+    },
+    {
+      "id": "kotlin",
+      "label": "Kotlin",
+      "category": "lenguaje",
+      "file": "kotlin.svg",
+      "source": "source/sheet-01.txt",
+      "sheetPosition": {
+        "row": 3,
+        "column": 1
+      }
+    },
+    {
+      "id": "javascript",
+      "label": "JavaScript",
+      "category": "lenguaje",
+      "file": "javascript.svg",
+      "source": "source/sheet-01.txt",
+      "sheetPosition": {
+        "row": 3,
+        "column": 2
+      }
+    },
+    {
+      "id": "python",
+      "label": "Python",
+      "category": "lenguaje",
+      "file": "python.svg",
+      "source": "source/sheet-01.txt",
+      "sheetPosition": {
+        "row": 3,
+        "column": 3
+      }
+    },
+    {
+      "id": "html",
+      "label": "HTML",
+      "category": "lenguaje",
+      "file": "html.svg",
+      "source": "source/sheet-01.txt",
+      "sheetPosition": {
+        "row": 3,
+        "column": 4
+      }
+    },
+    {
+      "id": "gdscript",
+      "label": "GDScript",
+      "category": "lenguaje",
+      "file": "gdscript.svg",
+      "source": "source/sheet-01.txt",
+      "sheetPosition": {
+        "row": 3,
+        "column": 5
+      }
+    },
+    {
+      "id": "cpp",
+      "label": "C++",
+      "category": "lenguaje",
+      "file": "cpp.svg",
+      "source": "source/sheet-01.txt",
+      "sheetPosition": {
+        "row": 3,
+        "column": 6
+      }
+    },
+    {
+      "id": "rust",
+      "label": "Rust",
+      "category": "lenguaje",
+      "file": "rust.svg",
+      "source": "source/sheet-01.txt",
+      "sheetPosition": {
+        "row": 3,
+        "column": 7
+      }
+    },
+    {
+      "id": "c-lang",
+      "label": "C",
+      "category": "lenguaje",
+      "file": "c-lang.svg",
+      "source": "source/sheet-01.txt",
+      "sheetPosition": {
+        "row": 3,
+        "column": 8
+      }
+    },
+    {
+      "id": "dart",
+      "label": "Dart",
+      "category": "lenguaje",
+      "file": "dart.svg",
+      "source": "source/sheet-01.txt",
+      "sheetPosition": {
+        "row": 3,
+        "column": 9
+      }
+    },
+    {
+      "id": "typescript",
+      "label": "TypeScript",
+      "category": "lenguaje",
+      "file": "typescript.svg",
+      "source": "source/sheet-01.txt",
+      "sheetPosition": {
+        "row": 3,
+        "column": 10
+      }
+    },
+    {
+      "id": "shell",
+      "label": "Shell",
+      "category": "lenguaje",
+      "file": "shell.svg",
+      "source": "source/sheet-02.txt",
+      "sheetPosition": {
+        "row": 1,
+        "column": 1
+      }
+    },
+    {
+      "id": "jupyter-notebook",
+      "label": "Jupyter Notebook",
+      "category": "notebook",
+      "file": "jupyter-notebook.svg",
+      "source": "source/sheet-02.txt",
+      "sheetPosition": {
+        "row": 1,
+        "column": 2
+      }
+    },
+    {
+      "id": "go",
+      "label": "Go",
+      "category": "lenguaje",
+      "file": "go.svg",
+      "source": "source/sheet-02.txt",
+      "sheetPosition": {
+        "row": 1,
+        "column": 3
+      }
+    },
+    {
+      "id": "mvi",
+      "label": "MVI",
+      "category": "arquitectura",
+      "file": "mvi.svg",
+      "source": "source/sheet-02.txt",
+      "sheetPosition": {
+        "row": 1,
+        "column": 4
+      }
+    }
+  ]
+}
