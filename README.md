@@ -18,3 +18,7 @@ pnpm dev
 - `src/assets`: recursos visuales locales.
 
 Los proyectos se editan en `src/model/projects.js`.
+
+## GitHub Pages
+
+El despliegue se construye automáticamente desde la rama `main`. En **Settings → Pages**, selecciona **GitHub Actions** como origen. Vite usa la ruta base `/Porfile/` para el sitio del repositorio.
